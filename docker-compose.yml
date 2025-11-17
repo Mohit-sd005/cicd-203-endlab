@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+  hospital-frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hospital-frontend
+    restart: always
+    ports:
+      - "8085:80"
